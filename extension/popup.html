@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Active Tab Keeper</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="logo"></div>
+        <h1>Active Tab Keeper</h1>
+        <div class="status-indicator">
+          <span id="status-dot"></span>
+          <span id="status-text">Initializing...</span>
+        </div>
+      </div>
+
+      <div class="content">
+        <p class="description">
+          Keeps your videos playing by maintaining tab activity.
+        </p>
+
+        <div class="status-card">
+          <div id="current-tab" class="current-tab">
+            Current Tab: <span id="tab-name">Loading...</span>
+          </div>
+          <div id="active-time" class="active-time">
+            Active for: <span id="time-active">0m</span>
+          </div>
+        </div>
+
+        <button id="toggleActive" class="primary-button">
+          <span class="button-icon">▶</span>
+          <span id="button-text">Keep Tab Active</span>
+        </button>
+
+        <div id="feedback" class="feedback-container"></div>
+      </div>
+
+      <div class="footer">
+        <button id="settings" class="icon-button">⚙️</button>
+        <span class="version">v1.0</span>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
